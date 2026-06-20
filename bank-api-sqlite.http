@@ -1,0 +1,6 @@
+@bank_api_sqlite_HostAddress = http://localhost:5082
+
+GET {{bank_api_sqlite_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
